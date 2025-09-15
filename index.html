@@ -6,17 +6,24 @@
   <title>Barbería Moderno | Cuts & Style</title>
   <meta name="description" content="Barbería Moderno ofrece cortes de cabello y afeitados premium. Reserva online y descubre nuestros servicios en CABA." />
   <meta name="keywords" content="barber, barber shop, haircut, shave, Buenos Aires" />
-  <!-- Open Graph (para cuando compartan en redes) -->
+
+  <!-- Open Graph -->
   <meta property="og:title" content="Barbería Moderno | Cuts & Style" />
   <meta property="og:description" content="Cortes y afeitados premium. Reserva online." />
-  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Barber+Moderno" />
+  <meta property="og:image" content="https://picsum.photos/1200/630?barber" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tu-landing.netlify.app" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" type="image/png">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Main navigation">
       <div class="brand">Barbería Moderno</div>
-      <button id="menuBtn" class="menu-btn">Menu</button>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">Menu</button>
       <ul class="nav-links">
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
@@ -26,13 +33,15 @@
   </header>
 
   <main>
+    <!-- Hero -->
     <section id="hero" class="hero">
-      <img src="https://via.placeholder.com/900x400.png?text=Barber+Moderno" alt="Barber shop interior" />
+      <img src="https://picsum.photos/900/400?barber" alt="Barber attending a client in a modern barber shop" />
       <h1>Classic & Modern Cuts</h1>
       <p>Premium haircuts and shaves. Book your appointment online.</p>
       <a class="btn" href="#contact">Book now</a>
     </section>
 
+    <!-- Services -->
     <section id="services" class="section">
       <h2>Our Services</h2>
       <ul>
@@ -42,20 +51,30 @@
       </ul>
     </section>
 
+    <!-- About -->
     <section id="about" class="section">
       <h2>About us</h2>
       <p>We combine craftsmanship and business tools to help barbers thrive.</p>
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section contact">
       <h2>Contact</h2>
-      <p>Email: contacto@barberiamoderno.com</p>
-      <p>Address: Av. Libertador 1234, CABA</p>
+      <p><strong>Email:</strong> contacto@barberiamoderno.com</p>
+      <p><strong>Address:</strong> Av. Libertador 1234, CABA</p>
+      <form class="contact-form">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Your email"><br><br>
+        <textarea id="message" name="message" rows="4" placeholder="Your message"></textarea><br>
+        <button type="submit" class="btn">Send</button>
+      </form>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2025 Barbería Moderno</p>
+    <p>&copy; 2025 Barbería Moderno | Designed with SEO basics</p>
   </footer>
 
   <script src="script.js"></script>
